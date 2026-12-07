@@ -42,11 +42,18 @@ Cada parte comparte siempre el resultado de su actividad con las otras dos.
 |---|---|---|---|---|---|---|
 | 1 | Taller de derechos humanos y Convención (CDPD) | Universidad (aportan MU y Mostazal) | MU · Mostazal | Año 1 (2027), durante todo el año | Por iniciar | |
 | 2 | Capacitación de líderes, con Feliza (Bolivia) invitada | MU | Universidad · Mostazal | Año 1, ¿mayo 2027? | Por iniciar | Confirmar fecha con Feliza |
-| 3 | Análisis del sistema de AP en la comuna | Mostazal | Universidad · MU | Año 1 → Año 2 | Por iniciar | Ligado a la capacitación (#2) |
+| 3 | Análisis del sistema de AP en la comuna | Mostazal | Universidad · MU | Año 1 → Año 2 | Por iniciar | Ligado a la capacitación (#2). Base: ver «Documentos de base para el análisis» |
 | 4 | Registro de todo el proceso como estudio | Universidad (Juan Pino) | MU · Mostazal | Año 2 (2028), cubre todo el proceso | Por iniciar | |
 | 5 | Análisis de cómo seguir la capacitación y el empoderamiento | MU | Universidad · Mostazal | Desde la capacitación de mayo (#2) → Año 2 | Por iniciar | Se piensa en la capacitación de mayo y desde ahí se pasa al paso siguiente |
 | 6 | Solicitud a JICA de un fondo de seguimiento | Ex becarios: José Luis, Pilar, Andrea | Universidad · MU · Mostazal | Sin fecha | Por iniciar | Invitar a Yaneth (Medellín, consejería de pares) |
 | 7 | *Meta:* capacitación de asistentes personales e inicio del piloto de servicio de AP | MU, con la Municipalidad | Universidad | Inicio del Año 2 (2028) | Meta orientativa | Ver «Horizonte a dos años» |
+
+### Documentos de base para el análisis
+
+Punto de partida para el análisis del sistema de AP en la comuna (#3) y para la meta del piloto (#7):
+
+- [Asistencia personal dentro de Chile Cuida — Mostazal](https://www.dropbox.com/scl/fi/jnmnkklpb00aymck6it20/20261204-Asistencia-personal-dentro-de-Chile-Cuida-Mostazal.pdf?rlkey=tw1mnqst3ad37ess1wz44kdhv&dl=0) (4 dic 2026)
+- [Anexo — Simulación de capas de apoyo (Chile Cuida + SENADIS + Municipio) — Mostazal](https://www.dropbox.com/scl/fi/1pbjgnb54qnhljbsgqd5i/20261205-Anexo-Simulaci-n-de-capas-de-apoyo-Chile-Cuida-SENADIS-Municipio-Mostazal.pdf?rlkey=nou4oqd48xuvavsa5j8mnd2ck&dl=0) (5 dic 2026)
 
 ## 2. Línea de tiempo de la Municipalidad de Mostazal
 
