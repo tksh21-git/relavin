@@ -26,6 +26,8 @@ Al pie:
 
 > + **Ex becarios** (José Luis, Pilar, Andrea) solicitan a **JICA un fondo de seguimiento**. (**Invitar a Yaneth desde Medellín, Colombia.** Ella es experta en consejería de pares.)
 
+Todos los ex becarios que hasta ahora han hecho la capacitación de JICA en este tema son de Rancagua, de modo que se espera que puedan avanzar como equipo. Andrea, egresada de la capacitación Mainstream 2026, participará en la capacitación de MU según corresponda.
+
 Notas de lectura:
 
 - «Juan» = Juan Pino Morán (UOH, Núcleo DISCA).
@@ -41,11 +43,11 @@ Cada parte comparte siempre el resultado de su actividad con las otras dos.
 | # | Actividad | Responsable | Comparte con | Período | Estado | Próximo paso / nota |
 |---|---|---|---|---|---|---|
 | 1 | Taller de derechos humanos y Convención (CDPD) | Universidad (aportan MU y Mostazal) | MU · Mostazal | Año 1 (2027), durante todo el año | Por iniciar | |
-| 2 | Capacitación de líderes, con Feliza (Bolivia) invitada | MU | Universidad · Mostazal | Año 1, ¿mayo 2027? | Por iniciar | Confirmar fecha con Feliza |
+| 2 | Capacitación de líderes, con Feliza (Bolivia) invitada | MU (con Andrea, según corresponda) | Universidad · Mostazal | Año 1, ¿mayo 2027? | Por iniciar | Confirmar fecha con Feliza. Andrea, egresada de la capacitación Mainstream 2026 (JICA), participa en la ejecución según corresponda |
 | 3 | Análisis del sistema de AP en la comuna | Mostazal | Universidad · MU | Año 1 → Año 2 | Por iniciar | Ligado a la capacitación (#2). Base: ver «Documentos de base para el análisis» |
 | 4 | Registro de todo el proceso como estudio | Universidad (Juan Pino) | MU · Mostazal | Año 2 (2028), cubre todo el proceso | Por iniciar | |
 | 5 | Análisis de cómo seguir la capacitación y el empoderamiento | MU | Universidad · Mostazal | Desde la capacitación de mayo (#2) → Año 2 | Por iniciar | Se piensa en la capacitación de mayo y desde ahí se pasa al paso siguiente |
-| 6 | Solicitud a JICA de un fondo de seguimiento | Ex becarios: José Luis, Pilar, Andrea | Universidad · MU · Mostazal | Sin fecha | Por iniciar | Invitar a Yaneth (Medellín, consejería de pares) |
+| 6 | Solicitud a JICA de un fondo de seguimiento | Ex becarios: José Luis, Pilar, Andrea | Universidad · MU · Mostazal | Sin fecha | Por iniciar | Invitar a Yaneth (Medellín, consejería de pares). Todos los ex becarios de JICA en este tema son de Rancagua: pueden avanzar como equipo |
 | 7 | *Meta:* capacitación de asistentes personales e inicio del piloto de servicio de AP | MU, con la Municipalidad | Universidad | Inicio del Año 2 (2028) | Meta orientativa | Ver «Horizonte a dos años» |
 
 ### Documentos de base para el análisis
