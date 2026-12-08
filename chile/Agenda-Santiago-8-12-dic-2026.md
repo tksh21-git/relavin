@@ -29,7 +29,7 @@ Todos nos alojamos en el mismo hotel, en Santiago Centro (los datos se comparten
 
 | Hora | Qué | Dónde |
 |---|---|---|
-| 08:30–08:45 | Salida del hotel en Uber | |
+| 09:00 | Salida del hotel en Uber (las credenciales ya se retiraron el día 9) | |
 | 10:00–10:30 | Sesión especial: consulta regional previa a la CSW71 | CEPAL, Sala Raúl Prebisch |
 | 10:45–12:20 | Panel 1: desigualdades de género, derechos y autonomía de las mujeres (ODS) | |
 | 12:30–14:30 | Receso | |
@@ -60,6 +60,6 @@ Takeshi se queda hasta el domingo 13.
 
 - **8日（火・祝）**：マルタさん・フェリペさん 7:00 着／**17:00 アンドレアさん宅**
 - **9日（水）**：8:30〜8:45 Uber 2台でホテル発 → CEPAL（入館証はパスポートで）→ 10:00〜16:30 理事会1日目 → **17:00〜18:30 AGC 会員の集まり**（Café Mo、ビタクラ）
-- **10日（木）**：10:00〜16:45 理事会2日目 → **18:00 メキシコ大使館のレセプション**（Las Condes）
+- **10日（木）**：9:00 ホテル発 → 10:00〜16:45 理事会2日目 → **18:00 メキシコ大使館のレセプション**（Las Condes）
 - **11日（金）**：**11:00 UDP 講演** → **15:00 JICA チリ事務所**
 - **12日（土）**：マルタさん・フェリペさん 朝の便（6:30ごろホテル発）／ルイサさん・カミラさん 午後の便（13:30ごろホテル発）
