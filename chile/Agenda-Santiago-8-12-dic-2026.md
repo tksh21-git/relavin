@@ -53,13 +53,3 @@ Todos nos alojamos en el mismo hotel, en Santiago Centro (los datos se comparten
 | ~13:30 | Luisa y Camila salen al aeropuerto (vuelo de la tarde) → Bogotá |
 
 Takeshi se queda hasta el domingo 13.
-
----
-
-# 日本語（確認用）
-
-- **8日（火・祝）**：マルタさん・フェリペさん 7:00 着／**17:00 アンドレアさん宅**
-- **9日（水）**：8:30〜8:45 Uber 2台でホテル発 → CEPAL（入館証はパスポートで）→ 10:00〜16:30 理事会1日目 → **17:00〜18:30 AGC 会員の集まり**（Café Mo、ビタクラ）
-- **10日（木）**：9:00 ホテル発 → 10:00〜16:45 理事会2日目 → **18:00 メキシコ大使館のレセプション**（Las Condes）
-- **11日（金）**：**11:00 UDP 講演** → **15:00 JICA チリ事務所**
-- **12日（土）**：マルタさん・フェリペさん 朝の便（6:30ごろホテル発）／ルイサさん・カミラさん 午後の便（13:30ごろホテル発）
